@@ -33,17 +33,17 @@ AI-powered job marketplace with **semantic matching (ONNX)**, real-time chat, an
 - 🧪 27 backend + 7 frontend tests (34 total) · CI green on push
 - 🐳 Docker Compose one-command · GitHub Actions
 
-### 🗺️ [Alumni Career Map](https://github.com/Alex247Git/alumni-career-map) · **Full-Stack** · `PHP Slim 4 · MySQL · Leaflet`
-Interactive world map of graduate careers — every job pinned, searchable, live data.
-- 🏗️ Layered PHP (Controllers / Domain / Infra / Middleware)
-- 🔑 JWT ownership · JSON/XML API · Docker Compose
-- ✅ CI PHP 8.2/8.3 + phpcs + phpstan + phpunit
-
 ### 🔥 [Autonomous Firefighting Simulation](https://github.com/Alex247Git/autonomous-firefighting-simulation) · **AI/ABM** · `Python · Mesa · Solara`
 Agent-Based Model of wildfire spread + AI-driven suppression, visualized live.
 - 🧠 Scientific depth — percolation threshold analysis at ~60% density
 - 🌬️ Wind · topography · weather dynamics
 - 📺 Real-time Solara dashboard
+
+### 🗺️ [Alumni Career Map](https://github.com/Alex247Git/alumni-career-map) · **Full-Stack** · `PHP Slim 4 · MySQL · Leaflet`
+Interactive world map of graduate careers — every job pinned, searchable, live data.
+- 🏗️ Layered PHP (Controllers / Domain / Infra / Middleware)
+- 🔑 JWT ownership · JSON/XML API · Docker Compose
+- ✅ CI PHP 8.2/8.3 + phpcs + phpstan + phpunit
 
 ---
 
